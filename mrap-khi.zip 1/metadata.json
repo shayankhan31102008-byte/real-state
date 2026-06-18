@@ -1,0 +1,6 @@
+{
+  "name": "MRAP-KHI",
+  "description": "Luxury Architecture, Interior Design and Construction firm based in Karachi, Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
